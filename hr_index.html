@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HR Agentic AI Workspace</title>
+  <link rel="stylesheet" href="./hr_styles.css">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar" id="sidebar">
+    <h2 class="brand"><span class="brand-mark">✦</span> HR Agentic AI</h2>
+
+    <div class="view-switch" role="group" aria-label="Switch workspace">
+      <button type="button" data-role="employee">Employee View</button>
+      <button type="button" data-role="manager">Manager View</button>
+    </div>
+
+    <nav id="nav" aria-label="Main navigation"></nav>
+
+    <div class="user-profile">
+      <div class="avatar" id="userAvatar"></div>
+      <div>
+        <strong id="userName"></strong>
+        <small id="userRole"></small>
+      </div>
+    </div>
+  </aside>
+
+  <div class="scrim" id="scrim"></div>
+
+  <main class="main">
+    <header class="header">
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu"></button>
+      <div class="header-title">
+        <span class="eyebrow" id="eyebrow"></span>
+        <h1 id="pageTitle"></h1>
+        <p id="pageSubtitle"></p>
+      </div>
+      <div class="header-actions">
+        <div class="search-wrap">
+          <input type="search" id="search" placeholder="Search..." autocomplete="off" aria-label="Search">
+          <div class="search-results" id="searchResults" hidden></div>
+        </div>
+        <button type="button" class="icon-btn bel id="bellBtn" aria-label="Notifications"></button>
+      </div>
+    </header>
+
+    <div class="screen" id="screen"></div>
+  </main>
+</div>
+
+<div class="toast-stack" id="toasts" aria-live="polite"></div>
+
+<script src="./hr_script.js"></script>
+</body>
+</html>
